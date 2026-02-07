@@ -1,0 +1,24 @@
+Feb 07, 2026 11:28:42 AM service.UserService register
+WARNING: Ro'yxatdan o'tishda xato: Email yoki parol noto'g'ri!
+Feb 07, 2026 11:29:53 AM service.UserService register
+WARNING: Ro'yxatdan o'tishda xato: Email yoki parol noto'g'ri!
+Feb 07, 2026 11:42:53 AM service.UserService register
+WARNING: Ro'yxatdan o'tishda xato: Email yoki parol noto'g'ri!
+Feb 07, 2026 12:20:04 PM service.UserService register
+INFO: Yangi user saqlandi : asliddinxonkomilov01@gmail.com
+Feb 07, 2026 12:21:26 PM service.ChatService sendMessage
+INFO: Xabar yuborildi: User{id=01cf5d57-27d5-4032-84ce-d2f897e57025, fullName='Asliddinxon', age=19, email='asliddinxonkomilov01@gmail.com', password='Asliddinxon01', localDateTime=2026-02-07T12:20:04.866923200}
+Feb 07, 2026 12:23:36 PM service.ChatService sendMessage
+INFO: Xabar yuborildi: User{id=01cf5d57-27d5-4032-84ce-d2f897e57025, fullName='Asliddinxon', age=19, email='asliddinxonkomilov01@gmail.com', password='Asliddinxon01', localDateTime=2026-02-07T12:20:04.866923200}
+Feb 07, 2026 12:24:54 PM service.ChatService sendMessage
+INFO: Xabar yuborildi: User{id=01cf5d57-27d5-4032-84ce-d2f897e57025, fullName='Asliddinxon', age=19, email='asliddinxonkomilov01@gmail.com', password='Asliddinxon01', localDateTime=2026-02-07T12:20:04.866923200}
+Feb 07, 2026 12:26:50 PM service.ChatService sendMessage
+INFO: Xabar yuborildi: User{id=01cf5d57-27d5-4032-84ce-d2f897e57025, fullName='Asliddinxon', age=19, email='asliddinxonkomilov01@gmail.com', password='Asliddinxon01', localDateTime=2026-02-07T12:20:04.866923200}
+Feb 07, 2026 12:27:29 PM service.ChatService sendMessage
+INFO: Xabar yuborildi: User{id=01cf5d57-27d5-4032-84ce-d2f897e57025, fullName='Asliddinxon', age=19, email='asliddinxonkomilov01@gmail.com', password='Asliddinxon01', localDateTime=2026-02-07T12:20:04.866923200}
+Feb 07, 2026 12:27:36 PM service.ChatService sendMessage
+INFO: Xabar yuborildi: User{id=01cf5d57-27d5-4032-84ce-d2f897e57025, fullName='Asliddinxon', age=19, email='asliddinxonkomilov01@gmail.com', password='Asliddinxon01', localDateTime=2026-02-07T12:20:04.866923200}
+Feb 07, 2026 1:19:41 PM service.ChatService sendMessage
+INFO: Xabar yuborildi: User{id=01cf5d57-27d5-4032-84ce-d2f897e57025, fullName='Asliddinxon', age=19, email='asliddinxonkomilov01@gmail.com', password='Asliddinxon01', localDateTime=2026-02-07T12:20:04.866923200}
+Feb 07, 2026 1:20:34 PM service.ChatService sendMessage
+INFO: Xabar yuborildi: User{id=01cf5d57-27d5-4032-84ce-d2f897e57025, fullName='Asliddinxon', age=19, email='asliddinxonkomilov01@gmail.com', password='Asliddinxon01', localDateTime=2026-02-07T12:20:04.866923200}
